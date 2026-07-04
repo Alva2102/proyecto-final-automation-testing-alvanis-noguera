@@ -1,0 +1,20 @@
+[
+  {
+    "descripcion": "usuario valido estandar",
+    "usuario": "standard_user",
+    "password": "secret_sauce",
+    "esperado": "exitoso"
+  },
+  {
+    "descripcion": "usuario bloqueado",
+    "usuario": "locked_out_user",
+    "password": "secret_sauce",
+    "esperado": "bloqueado"
+  },
+  {
+    "descripcion": "credenciales invalidas",
+    "usuario": "usuario_falso",
+    "password": "password_falso",
+    "esperado": "error"
+  }
+]

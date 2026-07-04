@@ -1,0 +1,16 @@
+[
+  {
+    "descripcion": "datos validos de envio",
+    "nombre": "Alvanis",
+    "apellido": "Noguera",
+    "codigo_postal": "1425",
+    "esperado": "exitoso"
+  },
+  {
+    "descripcion": "nombre vacio",
+    "nombre": "",
+    "apellido": "Noguera",
+    "codigo_postal": "1425",
+    "esperado": "error"
+  }
+]

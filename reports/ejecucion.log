@@ -1,0 +1,823 @@
+2026-07-04 16:52:43,699 [INFO] === TC-API-01: GET /users ===
+2026-07-04 16:52:44,644 [INFO] === TC-API-02: POST /users ===
+2026-07-04 16:52:45,403 [INFO] === TC-API-03: DELETE /users/2 ===
+2026-07-04 16:52:45,897 [INFO] === TC-API-04: Encadenamiento POST -> GET ===
+2026-07-04 16:52:46,384 [INFO] ====== WebDriver manager ======
+2026-07-04 16:52:51,069 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:52:51,441 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:52:51,752 [INFO] There is no [win64] chromedriver "149.0.7827.155" for browser google-chrome "149.0.7827" in cache
+2026-07-04 16:52:51,753 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:52:52,466 [INFO] WebDriver version 149.0.7827.155 selected
+2026-07-04 16:52:52,471 [INFO] Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/win32/chromedriver-win32.zip
+2026-07-04 16:52:52,472 [INFO] About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/win32/chromedriver-win32.zip
+2026-07-04 16:52:52,789 [INFO] Driver downloading response is 200
+2026-07-04 16:52:53,024 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:52:53,852 [INFO] Driver has been saved in cache [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155]
+2026-07-04 16:52:59,142 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:52:59,144 [INFO] === TC-UI-08: Agregar producto al carrito ===
+2026-07-04 16:52:59,144 [INFO] Ingresando usuario: standard_user
+2026-07-04 16:52:59,145 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 16:52:59,145 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:52:59,703 [INFO] Ingresando password
+2026-07-04 16:52:59,703 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:52:59,704 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:53:00,072 [INFO] Haciendo clic en boton login
+2026-07-04 16:53:00,073 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:53:00,304 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 16:53:00,380 [INFO] Agregando Backpack al carrito
+2026-07-04 16:53:00,380 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 16:53:00,589 [INFO] Esperando elemento: ('class name', 'shopping_cart_badge')
+2026-07-04 16:53:00,646 [INFO] Navegando al carrito
+2026-07-04 16:53:00,646 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 16:53:00,790 [INFO] Esperando elemento: ('css selector', '.cart_item .inventory_item_name')
+2026-07-04 16:53:00,869 [INFO] Item encontrado en el carrito
+2026-07-04 16:53:00,869 [INFO] TC-UI-08: PASSED
+2026-07-04 16:53:00,871 [INFO] Cerrando navegador
+2026-07-04 16:53:10,328 [INFO] ====== WebDriver manager ======
+2026-07-04 16:53:15,029 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:53:15,370 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:53:15,731 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:53:19,324 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:53:19,326 [INFO] === TC-UI-09: Checkout flujo completo ===
+2026-07-04 16:53:19,326 [INFO] Ingresando usuario: standard_user
+2026-07-04 16:53:19,327 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 16:53:19,327 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:53:19,934 [INFO] Ingresando password
+2026-07-04 16:53:19,935 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:53:19,935 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:53:20,293 [INFO] Haciendo clic en boton login
+2026-07-04 16:53:20,294 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:53:20,562 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 16:53:20,693 [INFO] Agregando Backpack al carrito
+2026-07-04 16:53:20,694 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 16:53:20,876 [INFO] Navegando al carrito
+2026-07-04 16:53:20,877 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 16:53:21,004 [INFO] Esperando elemento: ('css selector', '.cart_item .inventory_item_name')
+2026-07-04 16:53:21,048 [INFO] Item encontrado en el carrito
+2026-07-04 16:53:21,048 [INFO] Iniciando proceso de checkout
+2026-07-04 16:53:21,049 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 16:53:21,216 [INFO] Completando datos de checkout: Alvanis Noguera
+2026-07-04 16:53:21,216 [INFO] Escribiendo 'Alvanis' en: ('id', 'first-name')
+2026-07-04 16:53:21,216 [INFO] Esperando elemento: ('id', 'first-name')
+2026-07-04 16:53:31,585 [ERROR] Timeout: el elemento ('id', 'first-name') no aparecio en 10s
+2026-07-04 16:53:31,768 [ERROR] Test fallido. Screenshot: screenshots/20260704_165331_FAIL_test_checkout_flujo_completo.png
+2026-07-04 16:53:31,770 [INFO] Cerrando navegador
+2026-07-04 16:53:37,814 [INFO] ====== WebDriver manager ======
+2026-07-04 16:53:42,551 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:53:43,290 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:53:43,664 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:53:48,101 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:53:48,111 [INFO] === TC-UI-10 parametrizado: datos validos de envio ===
+2026-07-04 16:53:48,120 [INFO] Ingresando usuario: standard_user
+2026-07-04 16:53:48,121 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 16:53:48,121 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:53:49,345 [INFO] Ingresando password
+2026-07-04 16:53:49,346 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:53:49,347 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:53:50,148 [INFO] Haciendo clic en boton login
+2026-07-04 16:53:50,148 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:53:50,918 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 16:53:51,033 [INFO] Agregando Backpack al carrito
+2026-07-04 16:53:51,034 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 16:53:51,385 [INFO] Navegando al carrito
+2026-07-04 16:53:51,385 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 16:53:51,722 [INFO] Iniciando proceso de checkout
+2026-07-04 16:53:51,723 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 16:54:02,370 [ERROR] Test fallido. Screenshot: screenshots/20260704_165402_FAIL_test_checkout_parametrizado[datos0].png
+2026-07-04 16:54:02,372 [INFO] Cerrando navegador
+2026-07-04 16:54:08,495 [INFO] ====== WebDriver manager ======
+2026-07-04 16:54:13,367 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:54:13,719 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:54:14,041 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:54:17,499 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:54:17,501 [INFO] === TC-UI-10 parametrizado: nombre vacio ===
+2026-07-04 16:54:17,502 [INFO] Ingresando usuario: standard_user
+2026-07-04 16:54:17,502 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 16:54:17,503 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:54:17,927 [INFO] Ingresando password
+2026-07-04 16:54:17,928 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:54:17,928 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:54:18,196 [INFO] Haciendo clic en boton login
+2026-07-04 16:54:18,196 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:54:18,517 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 16:54:18,631 [INFO] Agregando Backpack al carrito
+2026-07-04 16:54:18,632 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 16:54:18,895 [INFO] Navegando al carrito
+2026-07-04 16:54:18,895 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 16:54:19,218 [INFO] Iniciando proceso de checkout
+2026-07-04 16:54:19,218 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 16:54:29,807 [ERROR] Test fallido. Screenshot: screenshots/20260704_165429_FAIL_test_checkout_parametrizado[datos1].png
+2026-07-04 16:54:29,809 [INFO] Cerrando navegador
+2026-07-04 16:54:35,854 [INFO] ====== WebDriver manager ======
+2026-07-04 16:54:40,335 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:54:40,665 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:54:40,987 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:54:44,523 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:54:44,524 [INFO] === TC-UI-01: Login exitoso ===
+2026-07-04 16:54:44,525 [INFO] Ingresando usuario: standard_user
+2026-07-04 16:54:44,525 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 16:54:44,526 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:54:44,981 [INFO] Ingresando password
+2026-07-04 16:54:44,982 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:54:44,982 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:54:45,235 [INFO] Haciendo clic en boton login
+2026-07-04 16:54:45,235 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:54:45,491 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 16:54:45,615 [INFO] TC-UI-01: PASSED
+2026-07-04 16:54:45,618 [INFO] Cerrando navegador
+2026-07-04 16:54:54,967 [INFO] ====== WebDriver manager ======
+2026-07-04 16:54:59,733 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:55:00,060 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:55:00,432 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:55:04,250 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:55:04,253 [INFO] === TC-UI-02: Login usuario bloqueado (escenario negativo) ===
+2026-07-04 16:55:04,253 [INFO] Ingresando usuario: locked_out_user
+2026-07-04 16:55:04,254 [INFO] Escribiendo 'locked_out_user' en: ('id', 'user-name')
+2026-07-04 16:55:04,255 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:55:04,926 [INFO] Ingresando password
+2026-07-04 16:55:04,927 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:55:04,927 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:55:05,302 [INFO] Haciendo clic en boton login
+2026-07-04 16:55:05,303 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:55:05,484 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 16:55:05,540 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 16:55:05,602 [INFO] TC-UI-02: PASSED
+2026-07-04 16:55:05,605 [INFO] Cerrando navegador
+2026-07-04 16:55:14,925 [INFO] ====== WebDriver manager ======
+2026-07-04 16:55:20,396 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:55:20,748 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:55:21,072 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:55:24,982 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:55:24,985 [INFO] === TC-UI-03: Login credenciales invalidas (escenario negativo) ===
+2026-07-04 16:55:24,986 [INFO] Ingresando usuario: usuario_inexistente
+2026-07-04 16:55:24,986 [INFO] Escribiendo 'usuario_inexistente' en: ('id', 'user-name')
+2026-07-04 16:55:24,987 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:55:25,684 [INFO] Ingresando password
+2026-07-04 16:55:25,684 [INFO] Escribiendo 'password_incorrecto' en: ('id', 'password')
+2026-07-04 16:55:25,684 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:55:26,090 [INFO] Haciendo clic en boton login
+2026-07-04 16:55:26,090 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:55:26,344 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 16:55:26,412 [INFO] TC-UI-03: PASSED
+2026-07-04 16:55:26,413 [INFO] Cerrando navegador
+2026-07-04 16:55:35,656 [INFO] ====== WebDriver manager ======
+2026-07-04 16:55:40,249 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:55:40,604 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:55:40,924 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:55:44,534 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:55:44,537 [INFO] === TC-UI-04 parametrizado: usuario valido estandar ===
+2026-07-04 16:55:44,537 [INFO] Ingresando usuario: standard_user
+2026-07-04 16:55:44,538 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 16:55:44,538 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:55:45,145 [INFO] Ingresando password
+2026-07-04 16:55:45,145 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:55:45,145 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:55:45,534 [INFO] Haciendo clic en boton login
+2026-07-04 16:55:45,534 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:55:45,902 [INFO] Login exitoso para: standard_user
+2026-07-04 16:55:45,902 [INFO] TC-UI-04 (usuario valido estandar): PASSED
+2026-07-04 16:55:45,904 [INFO] Cerrando navegador
+2026-07-04 16:55:55,102 [INFO] ====== WebDriver manager ======
+2026-07-04 16:55:59,755 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:56:00,083 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:56:00,453 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:56:04,079 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:56:04,082 [INFO] === TC-UI-04 parametrizado: usuario bloqueado ===
+2026-07-04 16:56:04,082 [INFO] Ingresando usuario: locked_out_user
+2026-07-04 16:56:04,083 [INFO] Escribiendo 'locked_out_user' en: ('id', 'user-name')
+2026-07-04 16:56:04,083 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:56:04,805 [INFO] Ingresando password
+2026-07-04 16:56:04,805 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:56:04,805 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:56:05,208 [INFO] Haciendo clic en boton login
+2026-07-04 16:56:05,208 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:56:05,385 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 16:56:05,426 [INFO] Error mostrado correctamente para: locked_out_user
+2026-07-04 16:56:05,426 [INFO] TC-UI-04 (usuario bloqueado): PASSED
+2026-07-04 16:56:05,428 [INFO] Cerrando navegador
+2026-07-04 16:56:14,646 [INFO] ====== WebDriver manager ======
+2026-07-04 16:56:19,250 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:56:19,571 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:56:19,899 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:56:23,537 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:56:23,540 [INFO] === TC-UI-04 parametrizado: credenciales invalidas ===
+2026-07-04 16:56:23,541 [INFO] Ingresando usuario: usuario_falso
+2026-07-04 16:56:23,541 [INFO] Escribiendo 'usuario_falso' en: ('id', 'user-name')
+2026-07-04 16:56:23,542 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:56:24,163 [INFO] Ingresando password
+2026-07-04 16:56:24,164 [INFO] Escribiendo 'password_falso' en: ('id', 'password')
+2026-07-04 16:56:24,164 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:56:24,576 [INFO] Haciendo clic en boton login
+2026-07-04 16:56:24,576 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:56:24,809 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 16:56:24,843 [INFO] Error mostrado correctamente para: usuario_falso
+2026-07-04 16:56:24,843 [INFO] TC-UI-04 (credenciales invalidas): PASSED
+2026-07-04 16:56:24,845 [INFO] Cerrando navegador
+2026-07-04 16:56:34,108 [INFO] ====== WebDriver manager ======
+2026-07-04 16:56:38,941 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:56:39,270 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:56:39,586 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:56:43,105 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:56:43,107 [INFO] === TC-UI-05: Navegacion catalogo completo ===
+2026-07-04 16:56:43,108 [INFO] Ingresando usuario: standard_user
+2026-07-04 16:56:43,109 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 16:56:43,109 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:56:43,564 [INFO] Ingresando password
+2026-07-04 16:56:43,564 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:56:43,565 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:56:43,877 [INFO] Haciendo clic en boton login
+2026-07-04 16:56:43,877 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:56:44,373 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 16:56:44,555 [INFO] Esperando elemento: ('id', 'react-burger-menu-btn')
+2026-07-04 16:56:44,621 [INFO] Esperando elemento: ('class name', 'product_sort_container')
+2026-07-04 16:56:44,760 [INFO] Primer producto: Sauce Labs Backpack — $29.99
+2026-07-04 16:56:44,762 [INFO] TC-UI-05: PASSED
+2026-07-04 16:56:44,765 [INFO] Cerrando navegador
+2026-07-04 16:56:54,102 [INFO] ====== WebDriver manager ======
+2026-07-04 16:56:58,674 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:56:58,995 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:56:59,315 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:57:02,837 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:57:02,839 [INFO] === TC-UI-06: Filtro precio menor a mayor ===
+2026-07-04 16:57:02,839 [INFO] Ingresando usuario: standard_user
+2026-07-04 16:57:02,840 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 16:57:02,840 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:57:03,262 [INFO] Ingresando password
+2026-07-04 16:57:03,263 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:57:03,263 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:57:03,471 [INFO] Haciendo clic en boton login
+2026-07-04 16:57:03,471 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:57:03,740 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 16:57:03,860 [INFO] Aplicando filtro: lohi
+2026-07-04 16:57:03,860 [INFO] Esperando elemento: ('class name', 'product_sort_container')
+2026-07-04 16:57:04,262 [INFO] Precios despues del filtro lohi: [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]
+2026-07-04 16:57:04,262 [INFO] TC-UI-06: PASSED
+2026-07-04 16:57:04,264 [INFO] Cerrando navegador
+2026-07-04 16:57:13,578 [INFO] ====== WebDriver manager ======
+2026-07-04 16:57:19,086 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:57:19,468 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 16:57:19,793 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 16:57:23,306 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 16:57:23,308 [INFO] === TC-UI-07: Filtro nombre Z a A ===
+2026-07-04 16:57:23,309 [INFO] Ingresando usuario: standard_user
+2026-07-04 16:57:23,309 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 16:57:23,309 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 16:57:23,866 [INFO] Ingresando password
+2026-07-04 16:57:23,866 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 16:57:23,866 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 16:57:24,225 [INFO] Haciendo clic en boton login
+2026-07-04 16:57:24,225 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 16:57:24,623 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 16:57:24,739 [INFO] Aplicando filtro: za
+2026-07-04 16:57:24,740 [INFO] Esperando elemento: ('class name', 'product_sort_container')
+2026-07-04 16:57:25,016 [INFO] Nombres despues del filtro za: ['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']
+2026-07-04 16:57:25,016 [INFO] TC-UI-07: PASSED
+2026-07-04 16:57:25,018 [INFO] Cerrando navegador
+2026-07-04 16:59:51,221 [INFO] === TC-API-01: GET /users ===
+2026-07-04 16:59:52,139 [INFO] === TC-API-02: POST /users ===
+2026-07-04 16:59:52,949 [INFO] === TC-API-03: DELETE /users/2 ===
+2026-07-04 16:59:53,461 [INFO] === TC-API-04: Encadenamiento POST -> GET ===
+2026-07-04 17:01:19,159 [INFO] === TC-API-01: GET /posts ===
+2026-07-04 17:01:19,600 [INFO] TC-API-01: 100 posts obtenidos. PASSED
+2026-07-04 17:01:19,604 [INFO] === TC-API-02: POST /posts ===
+2026-07-04 17:01:20,051 [INFO] TC-API-02: Post creado con id 101. PASSED
+2026-07-04 17:01:20,055 [INFO] === TC-API-03: DELETE /posts/1 ===
+2026-07-04 17:01:20,467 [INFO] TC-API-03: Post eliminado correctamente. PASSED
+2026-07-04 17:01:20,472 [INFO] === TC-API-04: Encadenamiento POST -> GET ===
+2026-07-04 17:01:20,887 [INFO] Post creado con id: 101
+2026-07-04 17:01:21,158 [INFO] Encadenamiento exitoso. Post obtenido: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-07-04 17:01:21,158 [INFO] TC-API-04: PASSED
+2026-07-04 17:03:19,843 [INFO] ====== WebDriver manager ======
+2026-07-04 17:03:26,455 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:03:26,886 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:03:27,280 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:03:33,008 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:03:33,012 [INFO] === TC-UI-08: Agregar producto al carrito ===
+2026-07-04 17:03:33,013 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:03:33,013 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:03:33,014 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:03:33,511 [INFO] Ingresando password
+2026-07-04 17:03:33,511 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:03:33,512 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:03:33,764 [INFO] Haciendo clic en boton login
+2026-07-04 17:03:33,765 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:03:34,193 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:03:34,346 [INFO] Agregando Backpack al carrito
+2026-07-04 17:03:34,347 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:03:34,708 [INFO] Esperando elemento: ('class name', 'shopping_cart_badge')
+2026-07-04 17:03:34,823 [INFO] Navegando al carrito
+2026-07-04 17:03:34,823 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:03:35,032 [INFO] Esperando elemento: ('css selector', '.cart_item .inventory_item_name')
+2026-07-04 17:03:40,358 [ERROR] Timeout: el elemento ('css selector', '.cart_item .inventory_item_name') no aparecio en 5s
+2026-07-04 17:03:40,359 [WARNING] No se encontro ningun item en el carrito
+2026-07-04 17:03:41,008 [ERROR] Test fallido. Screenshot: screenshots/20260704_170340_FAIL_test_agregar_producto_al_carrito.png
+2026-07-04 17:03:41,010 [INFO] Cerrando navegador
+2026-07-04 17:03:49,420 [INFO] ====== WebDriver manager ======
+2026-07-04 17:03:57,709 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:03:58,531 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:03:59,647 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:04:03,787 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:04:03,790 [INFO] === TC-UI-09: Checkout flujo completo ===
+2026-07-04 17:04:03,791 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:04:03,791 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:04:03,791 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:04:04,398 [INFO] Ingresando password
+2026-07-04 17:04:04,399 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:04:04,399 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:04:04,990 [INFO] Haciendo clic en boton login
+2026-07-04 17:04:04,990 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:04:05,441 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:04:05,540 [INFO] Agregando Backpack al carrito
+2026-07-04 17:04:05,541 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:04:05,808 [INFO] Navegando al carrito
+2026-07-04 17:04:05,808 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:04:06,024 [INFO] Esperando elemento: ('css selector', '.cart_item .inventory_item_name')
+2026-07-04 17:04:11,277 [ERROR] Timeout: el elemento ('css selector', '.cart_item .inventory_item_name') no aparecio en 5s
+2026-07-04 17:04:11,277 [WARNING] No se encontro ningun item en el carrito
+2026-07-04 17:04:11,581 [ERROR] Test fallido. Screenshot: screenshots/20260704_170411_FAIL_test_checkout_flujo_completo.png
+2026-07-04 17:04:11,583 [INFO] Cerrando navegador
+2026-07-04 17:04:18,049 [INFO] ====== WebDriver manager ======
+2026-07-04 17:04:23,680 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:04:24,431 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:04:24,961 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:04:29,233 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:04:29,236 [INFO] === TC-UI-10 parametrizado: datos validos de envio ===
+2026-07-04 17:04:29,238 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:04:29,238 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:04:29,238 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:04:30,228 [INFO] Ingresando password
+2026-07-04 17:04:30,228 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:04:30,228 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:04:30,814 [INFO] Haciendo clic en boton login
+2026-07-04 17:04:30,814 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:04:31,070 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:04:31,213 [INFO] Agregando Backpack al carrito
+2026-07-04 17:04:31,213 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:04:31,532 [INFO] Navegando al carrito
+2026-07-04 17:04:31,533 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:04:32,138 [INFO] Iniciando proceso de checkout
+2026-07-04 17:04:32,138 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 17:04:42,432 [ERROR] Test fallido. Screenshot: screenshots/20260704_170442_FAIL_test_checkout_parametrizado[datos0].png
+2026-07-04 17:04:42,433 [INFO] Cerrando navegador
+2026-07-04 17:04:49,550 [INFO] ====== WebDriver manager ======
+2026-07-04 17:04:55,221 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:04:55,612 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:04:56,001 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:05:00,011 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:05:00,013 [INFO] === TC-UI-10 parametrizado: nombre vacio ===
+2026-07-04 17:05:00,015 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:05:00,016 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:05:00,016 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:05:00,543 [INFO] Ingresando password
+2026-07-04 17:05:00,544 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:05:00,544 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:05:00,871 [INFO] Haciendo clic en boton login
+2026-07-04 17:05:00,871 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:05:01,193 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:05:01,303 [INFO] Agregando Backpack al carrito
+2026-07-04 17:05:01,304 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:05:01,560 [INFO] Navegando al carrito
+2026-07-04 17:05:01,561 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:05:01,803 [INFO] Iniciando proceso de checkout
+2026-07-04 17:05:01,803 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 17:05:24,747 [ERROR] Test fallido. Screenshot: screenshots/20260704_170524_FAIL_test_checkout_parametrizado[datos1].png
+2026-07-04 17:05:24,749 [INFO] Cerrando navegador
+2026-07-04 17:07:00,717 [INFO] ====== WebDriver manager ======
+2026-07-04 17:07:05,388 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:07:05,745 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:07:06,099 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:07:09,582 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:07:09,584 [INFO] === TC-UI-08: Agregar producto al carrito ===
+2026-07-04 17:07:09,584 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:07:09,585 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:07:09,585 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:07:09,995 [INFO] Ingresando password
+2026-07-04 17:07:09,996 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:07:09,996 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:07:10,242 [INFO] Haciendo clic en boton login
+2026-07-04 17:07:10,242 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:07:10,520 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:07:10,647 [INFO] Agregando Backpack al carrito
+2026-07-04 17:07:10,647 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:07:10,835 [INFO] Esperando elemento: ('class name', 'shopping_cart_badge')
+2026-07-04 17:07:10,904 [INFO] Navegando al carrito
+2026-07-04 17:07:10,904 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:07:11,031 [INFO] Esperando elemento: ('css selector', '.cart_item .inventory_item_name')
+2026-07-04 17:07:11,064 [INFO] Item encontrado en el carrito
+2026-07-04 17:07:11,064 [INFO] TC-UI-08: PASSED
+2026-07-04 17:07:11,066 [INFO] Cerrando navegador
+2026-07-04 17:07:20,429 [INFO] ====== WebDriver manager ======
+2026-07-04 17:07:25,295 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:07:25,746 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:07:26,139 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:07:30,041 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:07:30,044 [INFO] === TC-UI-09: Checkout flujo completo ===
+2026-07-04 17:07:30,046 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:07:30,046 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:07:30,046 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:07:30,685 [INFO] Ingresando password
+2026-07-04 17:07:30,685 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:07:30,686 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:07:30,935 [INFO] Haciendo clic en boton login
+2026-07-04 17:07:30,935 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:07:31,299 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:07:31,413 [INFO] Agregando Backpack al carrito
+2026-07-04 17:07:31,413 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:07:31,607 [INFO] Navegando al carrito
+2026-07-04 17:07:31,608 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:07:31,753 [INFO] Esperando elemento: ('css selector', '.cart_item .inventory_item_name')
+2026-07-04 17:07:31,790 [INFO] Item encontrado en el carrito
+2026-07-04 17:07:31,790 [INFO] Iniciando proceso de checkout
+2026-07-04 17:07:31,790 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 17:07:31,933 [INFO] Completando datos de checkout: Alvanis Noguera
+2026-07-04 17:07:31,934 [INFO] Escribiendo 'Alvanis' en: ('id', 'first-name')
+2026-07-04 17:07:31,934 [INFO] Esperando elemento: ('id', 'first-name')
+2026-07-04 17:07:32,080 [INFO] Escribiendo 'Noguera' en: ('id', 'last-name')
+2026-07-04 17:07:32,080 [INFO] Esperando elemento: ('id', 'last-name')
+2026-07-04 17:07:32,269 [INFO] Escribiendo '1425' en: ('id', 'postal-code')
+2026-07-04 17:07:32,270 [INFO] Esperando elemento: ('id', 'postal-code')
+2026-07-04 17:07:32,424 [INFO] Haciendo clic en Continue
+2026-07-04 17:07:32,425 [INFO] Haciendo clic en: ('id', 'continue')
+2026-07-04 17:07:32,659 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:07:32,705 [INFO] Esperando elemento: ('class name', 'summary_total_label')
+2026-07-04 17:07:32,816 [INFO] Total de la orden: Total: $32.39
+2026-07-04 17:07:32,817 [INFO] Haciendo clic en Finish
+2026-07-04 17:07:32,817 [INFO] Haciendo clic en: ('id', 'finish')
+2026-07-04 17:07:32,948 [INFO] Esperando elemento: ('class name', 'complete-header')
+2026-07-04 17:07:33,008 [INFO] TC-UI-09: PASSED
+2026-07-04 17:07:33,015 [INFO] Cerrando navegador
+2026-07-04 17:07:42,630 [INFO] ====== WebDriver manager ======
+2026-07-04 17:07:47,322 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:07:47,667 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:07:48,003 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:07:51,530 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:07:51,532 [INFO] === TC-UI-10 parametrizado: datos validos de envio ===
+2026-07-04 17:07:51,533 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:07:51,533 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:07:51,534 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:07:51,960 [INFO] Ingresando password
+2026-07-04 17:07:51,960 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:07:51,960 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:07:52,151 [INFO] Haciendo clic en boton login
+2026-07-04 17:07:52,151 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:07:52,447 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:07:52,544 [INFO] Agregando Backpack al carrito
+2026-07-04 17:07:52,545 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:07:52,795 [INFO] Navegando al carrito
+2026-07-04 17:07:52,796 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:07:52,946 [INFO] Iniciando proceso de checkout
+2026-07-04 17:07:52,946 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 17:07:53,114 [INFO] Completando datos de checkout: Alvanis Noguera
+2026-07-04 17:07:53,114 [INFO] Escribiendo 'Alvanis' en: ('id', 'first-name')
+2026-07-04 17:07:53,114 [INFO] Esperando elemento: ('id', 'first-name')
+2026-07-04 17:07:53,267 [INFO] Escribiendo 'Noguera' en: ('id', 'last-name')
+2026-07-04 17:07:53,267 [INFO] Esperando elemento: ('id', 'last-name')
+2026-07-04 17:07:53,433 [INFO] Escribiendo '1425' en: ('id', 'postal-code')
+2026-07-04 17:07:53,433 [INFO] Esperando elemento: ('id', 'postal-code')
+2026-07-04 17:07:53,596 [INFO] Haciendo clic en Continue
+2026-07-04 17:07:53,596 [INFO] Haciendo clic en: ('id', 'continue')
+2026-07-04 17:07:53,752 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:07:53,809 [INFO] Checkout con datos validos: llego al resumen correctamente
+2026-07-04 17:07:53,810 [INFO] TC-UI-10 (datos validos de envio): PASSED
+2026-07-04 17:07:53,811 [INFO] Cerrando navegador
+2026-07-04 17:08:03,187 [INFO] ====== WebDriver manager ======
+2026-07-04 17:08:07,867 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:08:08,230 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:08:08,576 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:08:12,176 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:08:12,179 [INFO] === TC-UI-10 parametrizado: nombre vacio ===
+2026-07-04 17:08:12,179 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:08:12,180 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:08:12,180 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:08:12,660 [INFO] Ingresando password
+2026-07-04 17:08:12,661 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:08:12,661 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:08:12,890 [INFO] Haciendo clic en boton login
+2026-07-04 17:08:12,890 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:08:13,155 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:08:13,281 [INFO] Agregando Backpack al carrito
+2026-07-04 17:08:13,282 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:08:13,517 [INFO] Navegando al carrito
+2026-07-04 17:08:13,518 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:08:13,654 [INFO] Iniciando proceso de checkout
+2026-07-04 17:08:13,654 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 17:08:13,814 [INFO] Completando datos de checkout:  Noguera
+2026-07-04 17:08:13,814 [INFO] Escribiendo '' en: ('id', 'first-name')
+2026-07-04 17:08:13,814 [INFO] Esperando elemento: ('id', 'first-name')
+2026-07-04 17:08:13,981 [INFO] Escribiendo 'Noguera' en: ('id', 'last-name')
+2026-07-04 17:08:13,981 [INFO] Esperando elemento: ('id', 'last-name')
+2026-07-04 17:08:14,215 [INFO] Escribiendo '1425' en: ('id', 'postal-code')
+2026-07-04 17:08:14,215 [INFO] Esperando elemento: ('id', 'postal-code')
+2026-07-04 17:08:14,400 [INFO] Haciendo clic en Continue
+2026-07-04 17:08:14,400 [INFO] Haciendo clic en: ('id', 'continue')
+2026-07-04 17:08:14,546 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 17:08:14,579 [INFO] Error mostrado correctamente para: nombre vacio
+2026-07-04 17:08:14,579 [INFO] TC-UI-10 (nombre vacio): PASSED
+2026-07-04 17:08:14,580 [INFO] Cerrando navegador
+2026-07-04 17:10:04,070 [INFO] === TC-API-01: GET /posts ===
+2026-07-04 17:10:04,403 [INFO] TC-API-01: 100 posts obtenidos. PASSED
+2026-07-04 17:10:04,407 [INFO] === TC-API-02: POST /posts ===
+2026-07-04 17:10:04,849 [INFO] TC-API-02: Post creado con id 101. PASSED
+2026-07-04 17:10:04,854 [INFO] === TC-API-03: DELETE /posts/1 ===
+2026-07-04 17:10:05,259 [INFO] TC-API-03: Post eliminado correctamente. PASSED
+2026-07-04 17:10:05,265 [INFO] === TC-API-04: Encadenamiento POST -> GET ===
+2026-07-04 17:10:05,681 [INFO] Post creado con id: 101
+2026-07-04 17:10:05,943 [INFO] Encadenamiento exitoso. Post obtenido: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-07-04 17:10:05,944 [INFO] TC-API-04: PASSED
+2026-07-04 17:10:05,947 [INFO] ====== WebDriver manager ======
+2026-07-04 17:10:10,787 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:10:11,109 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:10:11,451 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:10:14,947 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:10:14,949 [INFO] === TC-UI-08: Agregar producto al carrito ===
+2026-07-04 17:10:14,950 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:10:14,950 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:10:14,951 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:10:15,420 [INFO] Ingresando password
+2026-07-04 17:10:15,420 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:10:15,420 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:10:15,686 [INFO] Haciendo clic en boton login
+2026-07-04 17:10:15,686 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:10:15,923 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:10:16,009 [INFO] Agregando Backpack al carrito
+2026-07-04 17:10:16,009 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:10:16,215 [INFO] Esperando elemento: ('class name', 'shopping_cart_badge')
+2026-07-04 17:10:16,263 [INFO] Navegando al carrito
+2026-07-04 17:10:16,263 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:10:16,397 [INFO] Esperando elemento: ('css selector', '.cart_item .inventory_item_name')
+2026-07-04 17:10:16,432 [INFO] Item encontrado en el carrito
+2026-07-04 17:10:16,433 [INFO] TC-UI-08: PASSED
+2026-07-04 17:10:16,434 [INFO] Cerrando navegador
+2026-07-04 17:10:25,686 [INFO] ====== WebDriver manager ======
+2026-07-04 17:10:30,701 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:10:31,027 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:10:31,354 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:10:34,853 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:10:34,855 [INFO] === TC-UI-09: Checkout flujo completo ===
+2026-07-04 17:10:34,857 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:10:34,857 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:10:34,858 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:10:35,418 [INFO] Ingresando password
+2026-07-04 17:10:35,418 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:10:35,419 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:10:35,720 [INFO] Haciendo clic en boton login
+2026-07-04 17:10:35,721 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:10:36,112 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:10:36,254 [INFO] Agregando Backpack al carrito
+2026-07-04 17:10:36,255 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:10:36,444 [INFO] Navegando al carrito
+2026-07-04 17:10:36,445 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:10:36,548 [INFO] Esperando elemento: ('css selector', '.cart_item .inventory_item_name')
+2026-07-04 17:10:36,584 [INFO] Item encontrado en el carrito
+2026-07-04 17:10:36,584 [INFO] Iniciando proceso de checkout
+2026-07-04 17:10:36,585 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 17:10:36,755 [INFO] Completando datos de checkout: Alvanis Noguera
+2026-07-04 17:10:36,755 [INFO] Escribiendo 'Alvanis' en: ('id', 'first-name')
+2026-07-04 17:10:36,755 [INFO] Esperando elemento: ('id', 'first-name')
+2026-07-04 17:10:36,874 [INFO] Escribiendo 'Noguera' en: ('id', 'last-name')
+2026-07-04 17:10:36,874 [INFO] Esperando elemento: ('id', 'last-name')
+2026-07-04 17:10:37,011 [INFO] Escribiendo '1425' en: ('id', 'postal-code')
+2026-07-04 17:10:37,011 [INFO] Esperando elemento: ('id', 'postal-code')
+2026-07-04 17:10:37,158 [INFO] Haciendo clic en Continue
+2026-07-04 17:10:37,159 [INFO] Haciendo clic en: ('id', 'continue')
+2026-07-04 17:10:37,296 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:10:37,336 [INFO] Esperando elemento: ('class name', 'summary_total_label')
+2026-07-04 17:10:37,377 [INFO] Total de la orden: Total: $32.39
+2026-07-04 17:10:37,377 [INFO] Haciendo clic en Finish
+2026-07-04 17:10:37,377 [INFO] Haciendo clic en: ('id', 'finish')
+2026-07-04 17:10:37,477 [INFO] Esperando elemento: ('class name', 'complete-header')
+2026-07-04 17:10:37,515 [INFO] TC-UI-09: PASSED
+2026-07-04 17:10:37,516 [INFO] Cerrando navegador
+2026-07-04 17:10:46,778 [INFO] ====== WebDriver manager ======
+2026-07-04 17:10:51,394 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:10:51,734 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:10:52,064 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:10:55,542 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:10:55,545 [INFO] === TC-UI-10 parametrizado: datos validos de envio ===
+2026-07-04 17:10:55,547 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:10:55,547 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:10:55,547 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:10:56,044 [INFO] Ingresando password
+2026-07-04 17:10:56,045 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:10:56,045 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:10:56,334 [INFO] Haciendo clic en boton login
+2026-07-04 17:10:56,335 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:10:56,609 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:10:56,741 [INFO] Agregando Backpack al carrito
+2026-07-04 17:10:56,742 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:10:56,980 [INFO] Navegando al carrito
+2026-07-04 17:10:56,980 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:10:57,103 [INFO] Iniciando proceso de checkout
+2026-07-04 17:10:57,103 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 17:10:57,285 [INFO] Completando datos de checkout: Alvanis Noguera
+2026-07-04 17:10:57,285 [INFO] Escribiendo 'Alvanis' en: ('id', 'first-name')
+2026-07-04 17:10:57,285 [INFO] Esperando elemento: ('id', 'first-name')
+2026-07-04 17:10:57,426 [INFO] Escribiendo 'Noguera' en: ('id', 'last-name')
+2026-07-04 17:10:57,426 [INFO] Esperando elemento: ('id', 'last-name')
+2026-07-04 17:10:57,597 [INFO] Escribiendo '1425' en: ('id', 'postal-code')
+2026-07-04 17:10:57,597 [INFO] Esperando elemento: ('id', 'postal-code')
+2026-07-04 17:10:57,795 [INFO] Haciendo clic en Continue
+2026-07-04 17:10:57,796 [INFO] Haciendo clic en: ('id', 'continue')
+2026-07-04 17:10:57,961 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:10:58,014 [INFO] Checkout con datos validos: llego al resumen correctamente
+2026-07-04 17:10:58,014 [INFO] TC-UI-10 (datos validos de envio): PASSED
+2026-07-04 17:10:58,016 [INFO] Cerrando navegador
+2026-07-04 17:11:07,401 [INFO] ====== WebDriver manager ======
+2026-07-04 17:11:12,983 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:11:13,446 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:11:13,883 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:11:17,496 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:11:17,499 [INFO] === TC-UI-10 parametrizado: nombre vacio ===
+2026-07-04 17:11:17,500 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:11:17,500 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:11:17,500 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:11:17,901 [INFO] Ingresando password
+2026-07-04 17:11:17,902 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:11:17,902 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:11:18,099 [INFO] Haciendo clic en boton login
+2026-07-04 17:11:18,099 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:11:18,348 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:11:18,441 [INFO] Agregando Backpack al carrito
+2026-07-04 17:11:18,441 [INFO] Haciendo clic en: ('id', 'add-to-cart-sauce-labs-backpack')
+2026-07-04 17:11:18,649 [INFO] Navegando al carrito
+2026-07-04 17:11:18,649 [INFO] Haciendo clic en: ('class name', 'shopping_cart_link')
+2026-07-04 17:11:18,790 [INFO] Iniciando proceso de checkout
+2026-07-04 17:11:18,791 [INFO] Haciendo clic en: ('id', 'checkout')
+2026-07-04 17:11:18,984 [INFO] Completando datos de checkout:  Noguera
+2026-07-04 17:11:18,985 [INFO] Escribiendo '' en: ('id', 'first-name')
+2026-07-04 17:11:18,985 [INFO] Esperando elemento: ('id', 'first-name')
+2026-07-04 17:11:19,165 [INFO] Escribiendo 'Noguera' en: ('id', 'last-name')
+2026-07-04 17:11:19,165 [INFO] Esperando elemento: ('id', 'last-name')
+2026-07-04 17:11:19,385 [INFO] Escribiendo '1425' en: ('id', 'postal-code')
+2026-07-04 17:11:19,385 [INFO] Esperando elemento: ('id', 'postal-code')
+2026-07-04 17:11:19,537 [INFO] Haciendo clic en Continue
+2026-07-04 17:11:19,538 [INFO] Haciendo clic en: ('id', 'continue')
+2026-07-04 17:11:19,657 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 17:11:19,690 [INFO] Error mostrado correctamente para: nombre vacio
+2026-07-04 17:11:19,690 [INFO] TC-UI-10 (nombre vacio): PASSED
+2026-07-04 17:11:19,691 [INFO] Cerrando navegador
+2026-07-04 17:11:28,949 [INFO] ====== WebDriver manager ======
+2026-07-04 17:11:34,211 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:11:34,678 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:11:35,115 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:11:38,843 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:11:38,845 [INFO] === TC-UI-01: Login exitoso ===
+2026-07-04 17:11:38,846 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:11:38,846 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:11:38,847 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:11:39,452 [INFO] Ingresando password
+2026-07-04 17:11:39,453 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:11:39,453 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:11:39,825 [INFO] Haciendo clic en boton login
+2026-07-04 17:11:39,826 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:11:40,091 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:11:40,191 [INFO] TC-UI-01: PASSED
+2026-07-04 17:11:40,194 [INFO] Cerrando navegador
+2026-07-04 17:11:49,530 [INFO] ====== WebDriver manager ======
+2026-07-04 17:11:54,580 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:11:54,960 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:11:55,300 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:11:58,936 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:11:58,938 [INFO] === TC-UI-02: Login usuario bloqueado (escenario negativo) ===
+2026-07-04 17:11:58,939 [INFO] Ingresando usuario: locked_out_user
+2026-07-04 17:11:58,939 [INFO] Escribiendo 'locked_out_user' en: ('id', 'user-name')
+2026-07-04 17:11:58,940 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:11:59,556 [INFO] Ingresando password
+2026-07-04 17:11:59,557 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:11:59,557 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:11:59,977 [INFO] Haciendo clic en boton login
+2026-07-04 17:11:59,978 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:12:00,310 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 17:12:00,370 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 17:12:00,461 [INFO] TC-UI-02: PASSED
+2026-07-04 17:12:00,463 [INFO] Cerrando navegador
+2026-07-04 17:12:09,876 [INFO] ====== WebDriver manager ======
+2026-07-04 17:12:14,479 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:12:14,821 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:12:15,146 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:12:18,629 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:12:18,631 [INFO] === TC-UI-03: Login credenciales invalidas (escenario negativo) ===
+2026-07-04 17:12:18,632 [INFO] Ingresando usuario: usuario_inexistente
+2026-07-04 17:12:18,632 [INFO] Escribiendo 'usuario_inexistente' en: ('id', 'user-name')
+2026-07-04 17:12:18,633 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:12:19,235 [INFO] Ingresando password
+2026-07-04 17:12:19,235 [INFO] Escribiendo 'password_incorrecto' en: ('id', 'password')
+2026-07-04 17:12:19,235 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:12:19,654 [INFO] Haciendo clic en boton login
+2026-07-04 17:12:19,654 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:12:19,867 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 17:12:19,921 [INFO] TC-UI-03: PASSED
+2026-07-04 17:12:19,923 [INFO] Cerrando navegador
+2026-07-04 17:12:29,159 [INFO] ====== WebDriver manager ======
+2026-07-04 17:12:33,761 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:12:34,133 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:12:34,464 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:12:38,043 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:12:38,045 [INFO] === TC-UI-04 parametrizado: usuario valido estandar ===
+2026-07-04 17:12:38,046 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:12:38,046 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:12:38,047 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:12:38,558 [INFO] Ingresando password
+2026-07-04 17:12:38,558 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:12:38,559 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:12:38,796 [INFO] Haciendo clic en boton login
+2026-07-04 17:12:38,796 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:12:39,175 [INFO] Login exitoso para: standard_user
+2026-07-04 17:12:39,175 [INFO] TC-UI-04 (usuario valido estandar): PASSED
+2026-07-04 17:12:39,178 [INFO] Cerrando navegador
+2026-07-04 17:12:48,844 [INFO] ====== WebDriver manager ======
+2026-07-04 17:12:53,747 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:12:54,117 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:12:54,477 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:12:58,114 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:12:58,116 [INFO] === TC-UI-04 parametrizado: usuario bloqueado ===
+2026-07-04 17:12:58,117 [INFO] Ingresando usuario: locked_out_user
+2026-07-04 17:12:58,117 [INFO] Escribiendo 'locked_out_user' en: ('id', 'user-name')
+2026-07-04 17:12:58,118 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:12:58,585 [INFO] Ingresando password
+2026-07-04 17:12:58,585 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:12:58,586 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:12:58,857 [INFO] Haciendo clic en boton login
+2026-07-04 17:12:58,858 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:12:59,153 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 17:12:59,201 [INFO] Error mostrado correctamente para: locked_out_user
+2026-07-04 17:12:59,202 [INFO] TC-UI-04 (usuario bloqueado): PASSED
+2026-07-04 17:12:59,204 [INFO] Cerrando navegador
+2026-07-04 17:13:08,684 [INFO] ====== WebDriver manager ======
+2026-07-04 17:13:13,397 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:13:13,791 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:13:14,146 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:13:17,683 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:13:17,685 [INFO] === TC-UI-04 parametrizado: credenciales invalidas ===
+2026-07-04 17:13:17,686 [INFO] Ingresando usuario: usuario_falso
+2026-07-04 17:13:17,686 [INFO] Escribiendo 'usuario_falso' en: ('id', 'user-name')
+2026-07-04 17:13:17,687 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:13:18,045 [INFO] Ingresando password
+2026-07-04 17:13:18,045 [INFO] Escribiendo 'password_falso' en: ('id', 'password')
+2026-07-04 17:13:18,045 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:13:18,257 [INFO] Haciendo clic en boton login
+2026-07-04 17:13:18,258 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:13:18,406 [INFO] Esperando elemento: ('css selector', "[data-test='error']")
+2026-07-04 17:13:18,436 [INFO] Error mostrado correctamente para: usuario_falso
+2026-07-04 17:13:18,436 [INFO] TC-UI-04 (credenciales invalidas): PASSED
+2026-07-04 17:13:18,437 [INFO] Cerrando navegador
+2026-07-04 17:13:27,620 [INFO] ====== WebDriver manager ======
+2026-07-04 17:13:32,733 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:13:33,064 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:13:33,396 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:13:37,185 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:13:37,187 [INFO] === TC-UI-05: Navegacion catalogo completo ===
+2026-07-04 17:13:37,189 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:13:37,189 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:13:37,191 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:13:37,617 [INFO] Ingresando password
+2026-07-04 17:13:37,618 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:13:37,618 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:13:37,823 [INFO] Haciendo clic en boton login
+2026-07-04 17:13:37,823 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:13:38,100 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:13:38,252 [INFO] Esperando elemento: ('id', 'react-burger-menu-btn')
+2026-07-04 17:13:38,308 [INFO] Esperando elemento: ('class name', 'product_sort_container')
+2026-07-04 17:13:38,456 [INFO] Primer producto: Sauce Labs Backpack — $29.99
+2026-07-04 17:13:38,457 [INFO] TC-UI-05: PASSED
+2026-07-04 17:13:38,458 [INFO] Cerrando navegador
+2026-07-04 17:13:47,722 [INFO] ====== WebDriver manager ======
+2026-07-04 17:13:52,626 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:13:52,970 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:13:53,296 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:13:57,377 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:13:57,379 [INFO] === TC-UI-06: Filtro precio menor a mayor ===
+2026-07-04 17:13:57,380 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:13:57,380 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:13:57,381 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:13:57,942 [INFO] Ingresando password
+2026-07-04 17:13:57,942 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:13:57,942 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:13:58,157 [INFO] Haciendo clic en boton login
+2026-07-04 17:13:58,158 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:13:58,463 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:13:58,598 [INFO] Aplicando filtro: lohi
+2026-07-04 17:13:58,598 [INFO] Esperando elemento: ('class name', 'product_sort_container')
+2026-07-04 17:13:59,022 [INFO] Precios despues del filtro lohi: [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]
+2026-07-04 17:13:59,023 [INFO] TC-UI-06: PASSED
+2026-07-04 17:13:59,024 [INFO] Cerrando navegador
+2026-07-04 17:14:08,574 [INFO] ====== WebDriver manager ======
+2026-07-04 17:14:13,499 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:14:13,882 [INFO] Get LATEST chromedriver version for google-chrome
+2026-07-04 17:14:14,238 [INFO] Driver [C:\Users\Alvanis_Noguera\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-07-04 17:14:18,086 [INFO] Navegador abierto en: https://www.saucedemo.com
+2026-07-04 17:14:18,089 [INFO] === TC-UI-07: Filtro nombre Z a A ===
+2026-07-04 17:14:18,090 [INFO] Ingresando usuario: standard_user
+2026-07-04 17:14:18,090 [INFO] Escribiendo 'standard_user' en: ('id', 'user-name')
+2026-07-04 17:14:18,090 [INFO] Esperando elemento: ('id', 'user-name')
+2026-07-04 17:14:18,485 [INFO] Ingresando password
+2026-07-04 17:14:18,486 [INFO] Escribiendo 'secret_sauce' en: ('id', 'password')
+2026-07-04 17:14:18,486 [INFO] Esperando elemento: ('id', 'password')
+2026-07-04 17:14:18,711 [INFO] Haciendo clic en boton login
+2026-07-04 17:14:18,711 [INFO] Haciendo clic en: ('id', 'login-button')
+2026-07-04 17:14:18,988 [INFO] Esperando elemento: ('class name', 'title')
+2026-07-04 17:14:19,140 [INFO] Aplicando filtro: za
+2026-07-04 17:14:19,141 [INFO] Esperando elemento: ('class name', 'product_sort_container')
+2026-07-04 17:14:19,525 [INFO] Nombres despues del filtro za: ['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']
+2026-07-04 17:14:19,526 [INFO] TC-UI-07: PASSED
+2026-07-04 17:14:19,527 [INFO] Cerrando navegador

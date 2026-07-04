@@ -1,0 +1,22 @@
+# Entorno virtual de Python
+venv/
+env/
+.env/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache de Pytest
+.pytest_cache/
+
+# Screenshots generadas localmente
+screenshots/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
